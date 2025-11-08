@@ -1,0 +1,13 @@
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+*.cache
+*.log
+*.pdb
+*.exe
+*.dll
+.vs/
+TestResults/
